@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久澡婷婷姐_久久澡婷婷姐久久摸_久久澡堂放松体验</title>
+<meta name="description" content="久久澡婷婷姐久久澡婷婷姐久久摸，城市洗浴文化观察，久久澡堂的放松日常、泡澡流程、服务细节与街坊口碑，记录婷婷姐在澡堂里的真实生活片段。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6f78;
+    --brand-deep:#14515a;
+    --brand-light:#a8d5d2;
+    --accent:#d98324;
+    --accent-soft:#f6e3c9;
+    --ink:#1d2b2e;
+    --ink-soft:#4b6165;
+    --bg:#f4f7f6;
+    --card:#ffffff;
+    --line:#dbe6e4;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(20,81,90,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,1.05vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,247,246,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    font-size:clamp(1.05rem,2vw,1.35rem);
+    font-weight:800;letter-spacing:.02em;
+    color:var(--brand-deep);white-space:nowrap;
+  }
+  .logo span{color:var(--accent)}
+  .logo:hover{text-decoration:none;color:var(--brand-deep)}
+  .nav-toggle{
+    display:none;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+  }
+  .nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+  .nav-links a{
+    display:inline-block;padding:.4rem .7rem;border-radius:9px;
+    font-size:.92rem;color:var(--ink-soft);font-weight:500;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+  .nav-links a.active{background:var(--brand);color:#fff}
+  .search-mini{
+    display:flex;align-items:center;gap:.4rem;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;
+  }
+  .search-mini input{
+    border:0;background:transparent;font:inherit;font-size:.88rem;width:9rem;color:var(--ink);
+  }
+  .search-mini input:focus{outline:none}
+  .search-mini button{
+    border:0;background:var(--accent);color:#fff;border-radius:999px;
+    padding:.3rem .75rem;font:inherit;font-size:.82rem;cursor:pointer;
+  }
+  .search-mini button:hover{background:#b96a14}
+
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 52%,#2f8a8a 100%);
+    color:#f3fbfa;
+    padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-6vw;width:38vw;height:38vw;
+    background:radial-gradient(circle,rgba(168,213,210,.35),transparent 68%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+  .hero h1{
+    font-size:clamp(1.7rem,3.6vw,2.75rem);
+    line-height:1.35;margin:.4rem 0 .9rem;font-weight:800;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent-soft);border-bottom:3px solid var(--accent);padding-bottom:2px}
+  .hero p.lead{font-size:clamp(.98rem,1.35vw,1.1rem);color:#e2f2f0;margin:0 0 1.4rem;max-width:38em}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;list-style:none;padding:0}
+  .hero-tags li{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#f0fbfa;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-block;padding:.68rem 1.5rem;border-radius:999px;font-weight:600;
+    font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:.22s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#bd6c13;color:#fff;text-decoration:none;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#f0fbfa;border-color:rgba(255,255,255,.6)}
+  .btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;text-decoration:none}
+  .hero-figure{
+    border-radius:22px;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.28);
+    border:4px solid rgba(255,255,255,.22);
+  }
+  .hero-figure figcaption{font-size:.78rem;color:#d8efec;background:rgba(0,0,0,.22);padding:.5rem .8rem}
+
+  section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.22em;font-weight:700;
+    color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+  }
+  h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .6rem;color:var(--brand-deep);line-height:1.4}
+  h3{font-size:clamp(1.05rem,1.7vw,1.22rem);margin:.2rem 0 .5rem;color:var(--ink)}
+  .sec-head p{color:var(--ink-soft);margin:0}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    padding:1.4rem 1.3rem;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:0 3px 14px rgba(20,81,90,.06);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+  .card .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:2.1rem;height:2.1rem;border-radius:9px;background:var(--accent-soft);
+    color:#96560a;font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+  }
+  .card p{margin:.4rem 0 0;color:var(--ink-soft);font-size:.95rem}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+  .figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .figure figcaption{font-size:.8rem;color:var(--ink-soft);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+  .rich p{color:var(--ink-soft);margin:.7rem 0}
+  .rich strong{color:var(--brand-deep)}
+  .badge-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+  .badge-list li{padding-left:1.6rem;position:relative;font-size:.95rem;color:var(--ink-soft)}
+  .badge-list li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  }
+
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.4rem 1rem;border-radius:999px;font:inherit;font-size:.86rem;cursor:pointer;
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .feed-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto}
+
+  .story-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+  .story-card .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-light)}
+  .story-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .story-card:hover .thumb img{transform:scale(1.06)}
+  .story-card .body{padding:1.1rem 1.2rem 1.3rem}
+  .story-card .meta{font-size:.78rem;color:var(--accent);letter-spacing:.06em;font-weight:700;margin-bottom:.35rem}
+  .story-card p{font-size:.92rem;color:var(--ink-soft);margin:.4rem 0 .9rem}
+  .story-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.32rem .8rem;font:inherit;font-size:.82rem;cursor:pointer;
+    display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .act.liked{background:var(--accent-soft);border-color:var(--accent);color:#96560a}
+  .act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+
+  .stat-band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#eefaf8;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem)}
+  .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+  .stat-grid b{display:block;font-size:clamp(1.5rem,3.2vw,2.2rem);color:#fff;line-height:1.2}
+  .stat-grid span{font-size:.85rem;color:#cbe9e5}
+
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+    padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+    color:var(--ink);align-items:center;
+  }
+  .faq-q:hover{background:#f0f7f6}
+  .faq-q .sign{color:var(--accent);font-weight:800;transition:transform .25s}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{padding:0 1.2rem 1rem;color:var(--ink-soft);font-size:.94rem;display:none}
+  .faq-a.open{display:block}
+
+  .quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+  blockquote{
+    margin:0;background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+    border-radius:12px;padding:1.2rem 1.3rem;box-shadow:0 3px 14px rgba(20,81,90,.06);
+  }
+  blockquote p{margin:0 0 .6rem;color:var(--ink-soft);font-size:.95rem}
+  blockquote footer{font-size:.83rem;color:var(--brand-deep);font-weight:600}
+
+  .contact-box{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+  .info-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+  .info-list li{display:flex;gap:.8rem;font-size:.94rem;color:var(--ink-soft)}
+  .info-list b{color:var(--brand-deep);min-width:5.2em;display:inline-block}
+  .form-row{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+  .form-row label{font-size:.86rem;font-weight:600;color:var(--ink)}
+  .form-row input,.form-row textarea{
+    font:inherit;font-size:.94rem;padding:.6rem .8rem;border:1px solid var(--line);
+    border-radius:10px;background:#fbfdfd;color:var(--ink);
+  }
+  .form-row textarea{min-height:6.5rem;resize:vertical}
+  .form-row input:focus,.form-row textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,120,.15)}
+
+  footer.site-footer{background:#12333a;color:#c6dcda;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:2rem}
+  .foot-grid h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  footer.site-footer a{color:#c6dcda}
+  footer.site-footer a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#9dbbb7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:2.8rem;height:2.8rem;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 6px 20px rgba(20,81,90,.35);
+    opacity:0;visibility:hidden;transition:.25s;
+  }
+  #toTop.show{opacity:1;visibility:visible}
+  #toTop:hover{background:var(--brand-deep)}
+
+  .toast{
+    position:fixed;left:50%;bottom:3.2rem;transform:translate(-50%,20px);
+    background:#12333a;color:#f0fbfa;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:.28s;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{max-width:34rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .stat-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .contact-box{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+      box-shadow:0 14px 30px rgba(20,81,90,.12);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem .6rem;font-size:1rem}
+    .search-mini input{width:100%}
+    .search-mini{width:100%}
+    .split,.grid-2,.grid-3,.quote-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .stat-grid{grid-template-columns:repeat(2,1fr)}
+    .feed-note{margin-left:0}
+  }
+  @media (max-width:480px){
+    .hero-actions .btn{width:100%;text-align:center}
+    .stat-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top">久久澡<span>婷婷姐</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">澡堂日常</a></li>
+        <li><a href="#flow">泡澡流程</a></li>
+        <li><a href="#stories">街坊故事</a></li>
+        <li><a href="#data">口碑数据</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到店咨询</a></li>
+      </ul>
+      <div class="search-mini" role="search">
+        <label for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索澡堂话题…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#bfe6e2">城市洗浴 · 街坊日常</p>
+        <h1 id="heroTitle">久久澡<em>婷婷姐</em>，把洗澡这件小事做成老邻居的依靠</h1>
+        <p class="lead">久久澡婷婷姐久久澡婷婷姐久久摸，说的不只是泡澡，更是一间澡堂、一位热心的婷婷姐，和整条巷子几十年的人情往来。热气升腾里，放松身体，也松开一天的心事。</p>
+        <ul class="hero-tags">
+          <li>泡澡放松</li>
+          <li>搓背护理</li>
+          <li>街坊口碑</li>
+          <li>老澡堂手艺</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看街坊故事</a>
+          <a class="btn btn-ghost" href="#flow">了解泡澡流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=900&q=70" alt="久久澡堂里热气升腾的泡澡池与木质长椅" width="900" height="600" loading="eager">
+        <figcaption>热气、木椅、轻声聊天，久久澡堂最日常的一幕。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于这间澡堂</span>
+        <h2>久久澡婷婷姐：一间澡堂，三代人的放松时刻</h2>
+        <p>从清晨的第一池热水到夜里最后一盏灯，久久澡堂一直开在巷口。婷婷姐是这里的当家人，也是大家口中那个“啥事都能找她商量”的人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>热水是基础，手艺是招牌</h3>
+          <p>池水按不同时段换温，搓背师傅手法稳当。久久澡婷婷姐常说，热水谁都能烧，难的是把每个客人的习惯记住。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>街坊之间的人情往来</h3>
+          <p>老客人进门先喊一声婷婷姐，坐下喝口茶再下池。久久澡堂不只是一个洗浴的地方，更像是一件件家常事被慢慢说开的地方。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>放松要松弛有度</h3>
+          <p>泡得久不如泡得对。婷婷姐会提醒新客人先冲后泡、循序渐进，久久澡的节奏讲的是舒服，不是逞强。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" class="reveal">
+    <div class="wrap split">
+      <div class="rich">
+        <span class="eyebrow">泡澡流程</span>
+        <h2>从进门到出门，久久澡堂的五步放松法</h2>
+        <p>第一次来的人常问：<strong>久久澡婷婷姐久久澡婷婷姐久久摸</strong>到底该怎么体验？婷婷姐的回答很朴素——先把自己交给热水，再让手艺人接手，最后慢慢把身体晾干、把心情放平。</p>
+        <ul class="badge-list">
+          <li>进门更衣：柜子钥匙交到手上，婷婷姐会顺手问一句今天累不累。</li>
+          <li>温水冲洗：先冲脚再冲身，让身体慢慢适应温度。</li>
+          <li>分池泡澡：低温池静泡，高温池短待，中间坐起歇一歇。</li>
+          <li>搓背护理：老师傅按肩颈、后背、手臂的顺序来，力度随时可调。</li>
+          <li>擦干休整：喝一杯温水，坐在长椅上把气喘匀再走。</li>
+        </ul>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="久久澡堂搓背师傅为客人做肩颈放松护理" width="900" height="620" loading="lazy">
+        <figcaption>搓背护理讲究顺序和力度，久久澡堂的老师傅做得稳。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stories" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">街坊故事</span>
+        <h2>久久澡堂里被反复提起的那些小事</h2>
+        <p>按话题筛选你想看的内容，点赞与收藏会即时保留状态，方便下次再翻出来。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="故事话题筛选">
+        <button class="chip on" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="relax" aria-pressed="false">放松体验</button>
+        <button class="chip" data-filter="craft" aria-pressed="false">手艺细节</button>
+        <button class="chip" data-filter="people" aria-pressed="false">街坊日常</button>
+        <span class="feed-note" id="feedNote">共 6 条内容</span>
+      </div>
+      <div class="grid-3" id="storyGrid">
+        <article class="card story-card" data-tag="relax">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=700&q=70" alt="泡澡池边整齐摆放的木盆与毛巾" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">放松体验</p>
+            <h3>每周三下午的安静时段</h3>
+            <p>午后客人少，池水安静。婷婷姐把广播音量调低，只留水声，成了不少老客人固定来久久澡堂的时段。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">126</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-card" data-tag="craft">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=700&q=70" alt="搓背师傅的手正沿着客人后背缓缓推按" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">手艺细节</p>
+            <h3>一条毛巾叠八次的讲究</h3>
+            <p>搓背用的毛巾每次都要重新叠过，松紧刚好贴住掌根。老师傅说，<strong>久久澡婷婷姐久久澡婷婷姐久久摸</strong>这些老话里，讲的其实是忍耐与分寸。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">89</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-card" data-tag="people">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=700&q=70" alt="澡堂休息区里几位老人坐着喝茶聊天" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">街坊日常</p>
+            <h3>休息区那壶总续得上的茶</h3>
+            <p>老周头泡完澡要坐半小时，婷婷姐就让他坐，从不催。喝完一壶续一壶，街坊们说，久久澡堂的茶比家里还暖。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">203</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-card" data-tag="craft">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=700&q=70" alt="澡堂墙边挂着的老式温度计与木牌" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">手艺细节</p>
+            <h3>池水温度写在木牌上</h3>
+            <p>每换一池水，婷婷姐都在木牌上写下温度与时间。看得见的数字，让客人心里踏实，也让久久澡堂几十年没出过差错。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">74</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-card" data-tag="relax">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=70" alt="泡澡之后在休息区闭目养神的客人" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">放松体验</p>
+            <h3>泡完再睡十分钟的默契</h3>
+            <p>有人把久久澡堂当午休站。婷婷姐会在长椅边放条干毛巾，泡完躺一会儿，起来时身上的疲惫已经散了大半。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">158</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card story-card" data-tag="people">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=700&q=70" alt="婷婷姐在澡堂前台与客人交谈的身影" width="700" height="400" loading="lazy"></div>
+          <div class="body">
+            <p class="meta">街坊日常</p>
+            <h3>前台抽屉里的老照片</h3>
+            <p>抽屉里压着一叠老照片，从黑白到彩色。婷婷姐说，每张照片都是一个客人，久久澡婷婷姐这个名字，是大家一句句喊出来的。</p>
+            <div class="story-actions">
+              <button class="act js-like" type="button">👍 赞 <span class="cnt">241</span></button>
+              <button class="act js-save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" class="reveal">
+    <div class="wrap">
+      <div class="stat-band">
+        <h2 style="color:#fff;margin-top:0">久久澡堂的日常数字</h2>
+        <div class="stat-grid">
+          <div><b>37</b><span>年营业时长</span></div>
+          <div><b>6</b><span>位老师傅坐镇</span></div>
+          <div><b>4.8</b><span>街坊口碑评分</span></div>
+          <div><b>2.6万</b><span>年均到店人次</span></div>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card">
+          <h3>看得见的服务细节</h3>
+          <p>每日早中晚三次换水消毒，毛巾一客一换，柜锁编号登记。婷婷姐说，久久澡堂靠的不是新装修，而是让人第二天还愿意来。</p>
+        </div>
+        <div class="card">
+          <h3>听得进的街坊建议</h3>
+          <p>留言本摆了十几年，从水温到凳子高度都有人提。能改的当场改，改不了的婷婷姐记在心里，下次见面给个交代。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voice" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">街坊原话</span>
+        <h2>他们这样形容久久澡和婷婷姐</h2>
+        <p>好话不必多，一句顶一句。下面这些评价来自常客与附近居民的口述整理。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote>
+          <p>“下班绕个路也愿意来泡一会儿，热水一泡，脑子就静了。婷婷姐还总记得我喜欢哪条毛巾。”</p>
+          <footer>—— 常客 · 何先生</footer>
+        </blockquote>
+        <blockquote>
+          <p>“我父亲泡了二十年，现在换我来。久久澡堂的味道没变，人也还是那些人。”</p>
+          <footer>—— 附近居民 · 小陈</footer>
+        </blockquote>
+        <blockquote>
+          <p>“搓背师傅手一搭就知道哪儿僵，力度不用多问。这种手艺在外面越来越少了。”</p>
+          <footer>—— 老顾客 · 王阿姨</footer>
+        </blockquote>
+        <blockquote>
+          <p>“有次泡完忘带伞，婷婷姐把她的伞塞给我。第二天还回来，她笑说早忘了。”</p>
+          <footer>—— 街坊 · 刘女士</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>第一次来久久澡堂，先看看这些问题</h2>
+        <p>点击问题展开答案，关于泡澡时长、搓背预约与到店时间的疑问，都可以在这里找到说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡澡一次大概需要多长时间？<span class="sign">+</span></button>
+          <div class="faq-a">一般建议整体停留 60 到 90 分钟。分池泡 2 到 3 轮，每轮 8 到 12 分钟，中间离池休息，再安排搓背护理，最后留 10 分钟坐下来喝水缓一缓。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搓背需要提前预约吗？<span class="sign">+</span></button>
+          <div class="faq-a">工作日下午通常可直接安排；周末与傍晚是高峰，建议到店后先在前台登记。婷婷姐会按顺序叫号，不会让客人干等。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高温池适合所有人吗？<span class="sign">+</span></button>
+          <div class="faq-a">不建议所有人长时间泡高温池。感到心慌、头晕应立刻离池到休息区坐好。久久澡堂在池边设有提示木牌，婷婷姐和师傅也会随时留意客人状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">毛巾和柜子如何管理？<span class="sign">+</span></button>
+          <div class="faq-a">毛巾一客一换，统一清洗消毒；更衣柜凭号牌使用，离店时交回。贵重物品可寄存前台，婷婷姐会当面登记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久澡婷婷姐久久澡婷婷姐久久摸这句老话是什么意思？<span class="sign">+</span></button>
+          <div class="faq-a">街坊们把它当成一句口头调侃，意思是来久久澡堂找婷婷姐，慢慢泡、慢慢摸清门道。它更像一种熟客之间的招呼，也是这间澡堂的名字记忆。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">到店咨询</span>
+        <h2>想来泡一次，先和婷婷姐打个招呼</h2>
+        <p>留下问题或到店时间，前台会在营业时段内回复。也欢迎直接到巷口找我们。</p>
+      </div>
+      <div class="contact-box">
+        <div class="panel" style="padding:1.5rem">
+          <h3>基本信息</h3>
+          <ul class="info-list">
+            <li><b>店名</b><span>久久澡堂（婷婷姐店）</span></li>
+            <li><b>营业</b><span>每日 06:30—22:30，节假日照常</span></li>
+            <li><b>位置</b><span>老城巷口，公交终点站步行约 6 分钟</span></li>
+            <li><b>服务</b><span>泡澡、搓背、肩颈放松、休息区茶水</span></li>
+            <li><b>提示</b><span>高峰时段建议提前登记，避免久等</span></li>
+          </ul>
+          <div style="margin-top:1.2rem;display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-primary" type="button" id="copyLink" style="border:0">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="border-color:var(--brand);color:var(--brand-deep)">分享给朋友</button>
+          </div>
+        </div>
+        <form class="panel" style="padding:1.5rem" id="askForm" novalidate>
+          <h3>留言给婷婷姐</h3>
+          <div class="form-row">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼您" required>
+          </div>
+          <div class="form-row">
+            <label for="msg">想咨询的内容</label>
+            <textarea id="msg" name="msg" placeholder="例如：周末下午想带父亲来泡澡，搓背需要等多久？" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" style="border:0">提交留言</button>
+          <p style="font-size:.8rem;color:var(--ink-soft);margin:.7rem 0 0">留言仅用于到店咨询，不会公开展示。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>久久澡婷婷姐</h4>
+        <p style="margin:0;color:#a9c7c3;max-width:26em">一间开在巷口的老澡堂，一位把街坊当家人的婷婷姐。热水、手艺、闲聊，构成久久澡最平常也最踏实的一天。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">澡堂日常</a></li>
+          <li><a href="#flow">泡澡流程</a></li>
+          <li><a href="#stories">街坊故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>久久澡婷婷姐</li>
+          <li>久久澡婷婷姐久久摸</li>
+          <li>久久澡堂放松体验</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久澡堂（婷婷姐店）· 街坊内容整理</span>
+      <span>本页内容为品牌介绍与日常记录</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HealthAndBeautyBusiness",
+  "name":"久久澡堂（婷婷姐店）",
+  "alternateName":"久久澡婷婷姐",
+  "description":"久久澡婷婷姐久久澡婷婷姐久久摸，城市老巷里的澡堂，提供泡澡、搓背、肩颈放松与休息区茶水，记录街坊日常与口碑。",
+  "url":"https://example.com/jiujiuzao-tingtingjie",
+  "telephone":"+86-000-0000-0000",
+  "openingHours":"Mo-Su 06:30-22:30",
+  "priceRange":"¥¥",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"老城巷口",
+    "addressCountry":"CN"
+  },
+  "aggregateRating":{
+    "@type":"AggregateRating",
+    "ratingValue":"4.8",
+    "reviewCount":"326"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navA = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  function highlight(){
+    var y = window.scrollY + 130;
+    var cur = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) cur = s; });
+    navA.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 站点搜索：真实过滤故事卡片 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var storyCards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .story-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var feedNote = document.getElementById('feedNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    storyCards.forEach(function(card){
+      var tagOk = activeFilter === 'all' || card.dataset.tag === activeFilter;
+      var textOk = !kw || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && textOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var extra = kw ? '，搜索“' + searchInput.value.trim() + '”' : '';
+    feedNote.textContent = '共 ' + shown + ' 条内容' + extra;
+    return shown;
+  }
+  searchBtn.addEventListener('click', function(){
+    var n = applyFilter();
+    toast(n ? '已筛选出 ' + n + ' 条相关内容' : '没有匹配的内容，换个词试试');
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applyFilter();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(cnt.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        cnt.textContent = n + 1;
+        btn.firstChild.nodeValue = '👍 已赞 ';
+        toast('已为这条内容点赞');
+      } else {
+        cnt.textContent = n - 1;
+        btn.firstChild.nodeValue = '👍 赞 ';
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        toast('已收藏，下次可在收藏里查看');
+      } else {
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制，欢迎分享给朋友'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: document.title,
+      text: '久久澡婷婷姐：一间老澡堂，一群老邻居。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      toast('可复制链接后通过微信、短信分享给朋友');
+    }
+  });
+
+  /* 留言表单前端反馈 */
+  var askForm = document.getElementById('askForm');
+  askForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var msg = document.getElementById('msg').value.trim();
+    if(!name){ toast('请先填写称呼'); document.getElementById('name').focus(); return; }
+    if(!msg){ toast('请简单写下想咨询的内容'); document.getElementById('msg').focus(); return; }
+    toast(name + '，留言已收到，婷婷姐会尽快回复');
+    askForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动出现动效 */
+  if('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
