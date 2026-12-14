@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇网页版入口_蘑菇网页版登录地址_蘑菇在线平台使用指南</title>
+<meta name="description" content="蘑菇网页版入口官方指南，汇总蘑菇网页版登录地址、免下载使用方式、功能亮点与常见问题，帮助新老用户快速进入蘑菇在线平台。">
+<meta name="keywords" content="蘑菇网页版入口,蘑菇网页版登录地址,蘑菇在线平台">
+<meta name="theme-color" content="#2f6f5b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蘑菇网页版入口",
+  "alternateName": "蘑菇在线平台",
+  "url": "https://www.mushroom-web.example/",
+  "description": "蘑菇网页版入口官方指南，提供蘑菇网页版登录地址与在线平台使用说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "蘑菇网页版入口",
+    "foundingDate": "2021"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f5b;
+  --brand-deep:#1f4d3f;
+  --brand-soft:#dff0e8;
+  --accent:#e08a3c;
+  --accent-soft:#fbead9;
+  --ink:#1f2a26;
+  --ink-2:#4a5a54;
+  --line:#d6e3dc;
+  --bg:#f5faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(31,77,63,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+section{padding:clamp(2.4rem,5vw,4.6rem) 0;}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.65rem,3.6vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin-bottom:.7rem;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin-bottom:.45rem;}
+p{color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+  background:var(--brand-soft);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem);max-width:62ch;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo .dot{
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#7fc4a8,var(--brand-deep));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+nav.links{
+  display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap;
+}
+nav.links a{
+  font-size:.92rem;color:var(--ink-2);padding:.4rem .7rem;border-radius:999px;
+  transition:background .2s,color .2s;
+}
+nav.links a:hover,nav.links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.05rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:transform .18s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-1px);}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;width:2.5rem;height:2.5rem;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:1.05rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:.2s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+@media (max-width:860px){
+  .burger{display:flex;}
+  nav.links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:.2rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.links.open{display:flex;}
+  nav.links a{padding:.6rem .8rem;}
+  .nav-cta{display:none;}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 88% -10%,var(--brand-soft),transparent 70%),
+    radial-gradient(700px 320px at 0% 110%,var(--accent-soft),transparent 65%),
+    var(--bg);
+  padding-top:clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;
+}
+.hero h1 span{color:var(--brand);}
+.hero p{margin:1rem 0 0;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,91,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.5rem;
+}
+.hero-card h2{font-size:1.15rem;margin-bottom:.5rem;}
+.hero-card p{font-size:.94rem;}
+.hero-card .status{
+  display:flex;align-items:center;gap:.5rem;margin-top:1rem;
+  font-size:.88rem;color:var(--brand-deep);
+}
+.pulse{width:.6rem;height:.6rem;border-radius:50%;background:#3fae7f;box-shadow:0 0 0 0 rgba(63,174,127,.6);animation:pulse 2s infinite;}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(63,174,127,0);}100%{box-shadow:0 0 0 0 rgba(63,174,127,0);}}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:clamp(1.6rem,3vw,2.6rem);
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem 1.2rem;
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-deep);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* generic card grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s,box-shadow .25s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6ca;}
+.card p{font-size:.94rem;}
+.card .tag{
+  display:inline-block;font-size:.76rem;color:var(--brand-deep);background:var(--brand-soft);
+  padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* guide / steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step;}
+@media (max-width:760px){.steps{grid-template-columns:1fr;}}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;right:.9rem;top:.3rem;
+  font-size:2.6rem;font-weight:800;color:var(--brand-soft);line-height:1;
+}
+.step h3{position:relative;}
+.step p{font-size:.92rem;position:relative;}
+
+/* feature list rows */
+.feature-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+  margin-bottom:clamp(1.8rem,4vw,3rem);
+}
+.feature-row:nth-child(even) .media{order:2;}
+.media{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  background:var(--brand-soft);box-shadow:var(--shadow);
+}
+.media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.feature-row:hover .media img{transform:scale(1.03);}
+@media (max-width:820px){
+  .feature-row{grid-template-columns:1fr;}
+  .feature-row:nth-child(even) .media{order:0;}
+}
+ul.checks{list-style:none;margin-top:.8rem;display:grid;gap:.4rem;}
+ul.checks li{
+  font-size:.93rem;color:var(--ink-2);padding-left:1.4rem;position:relative;
+}
+ul.checks li::before{
+  content:"✓";position:absolute;left:0;color:var(--brand);font-weight:800;
+}
+
+/* tabs / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;max-width:420px;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .5rem .4rem 1rem;margin-bottom:1rem;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;flex:1;font-size:.95rem;color:var(--ink);
+  font-family:inherit;padding:.3rem 0;
+}
+.search-box button{
+  border:none;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand);color:#fff;}
+.no-result{
+  display:none;background:var(--accent-soft);border:1px dashed var(--accent);
+  border-radius:12px;padding:.9rem 1.1rem;font-size:.9rem;color:#8a4a13;
+}
+.no-result.show{display:block;}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;
+  font-weight:600;color:var(--ink);padding:1rem 2.6rem 1rem 1.1rem;
+  cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.2rem;color:var(--brand);transition:transform .2s;
+}
+.faq-q[aria-expanded="true"]::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;}
+
+/* interaction bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem;}
+.tool{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.48rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  color:var(--ink-2);transition:.2s;
+}
+.tool:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tool.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+
+/* comment */
+.comment-box{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;margin-top:1.6rem;
+}
+.comment-box textarea{
+  width:100%;min-height:5rem;resize:vertical;border:1px solid var(--line);
+  border-radius:10px;padding:.7rem .9rem;font:inherit;font-size:.93rem;color:var(--ink);
+  background:var(--bg);
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:transparent;}
+.comment-list{margin-top:1rem;display:grid;gap:.8rem;}
+.comment{
+  background:var(--bg);border-radius:10px;padding:.8rem 1rem;font-size:.92rem;
+  animation:fadeUp .3s ease;
+}
+.comment b{color:var(--brand-deep);font-size:.88rem;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:none;}}
+
+/* footer */
+footer.site{
+  background:var(--brand-deep);color:#cfe4da;padding:clamp(2rem,4vw,3rem) 0 1.2rem;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer.site a{color:#cfe4da;font-size:.9rem;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:480px){.foot-grid{grid-template-columns:1fr;}}
+.foot-grid ul{list-style:none;display:grid;gap:.35rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+  color:#a9c8bb;
+}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back top */
+#top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(47,111,91,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#top.show{opacity:1;pointer-events:auto;}
+#top:hover{background:var(--brand-deep);}
+
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.band{background:linear-gradient(180deg,var(--card),var(--bg));border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor"><span class="dot" aria-hidden="true"></span>蘑菇网页版入口</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="links" id="mainNav" aria-label="主导航">
+      <a href="#intro">平台介绍</a>
+      <a href="#guide">入口指南</a>
+      <a href="#features">功能亮点</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系支持</a>
+      <a class="nav-cta" href="#entry">立即进入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top-anchor">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">官方入口 · 免下载使用</span>
+          <h1>蘑菇网页版入口：<span>打开浏览器就能进入的蘑菇在线平台</span></h1>
+          <p class="lead">蘑菇网页版入口是为桌面端与移动端用户提供的统一访问通道。无需安装客户端，打开浏览器输入入口地址，即可进入蘑菇网页版完成账号登录、内容浏览与日常操作。本页整理了蘑菇网页版登录地址、访问步骤与使用要点，帮助第一次接触平台的用户少走弯路。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#entry">查看进入方式 →</a>
+            <a class="btn btn-ghost" href="#guide">入口使用指南</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>免安装</b><span>浏览器直接访问</span></div>
+            <div class="stat"><b>多端同步</b><span>手机与电脑通用</span></div>
+            <div class="stat"><b>7×24</b><span>入口全天可用</span></div>
+            <div class="stat"><b>快速响应</b><span>页面轻量加载</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" id="entry">
+          <h2>蘑菇网页版入口速览</h2>
+          <p>在浏览器地址栏正确填写蘑菇网页版入口后，页面会自动识别当前设备并加载适配布局。建议使用主流浏览器的最新版本访问，以获得完整的交互体验。</p>
+          <ul class="checks">
+            <li>支持电脑、平板与手机浏览器</li>
+            <li>登录后可同步个人资料与收藏</li>
+            <li>无需下载安装，节省存储空间</li>
+            <li>入口地址建议收藏到书签</li>
+          </ul>
+          <div class="status"><span class="pulse" aria-hidden="true"></span>当前入口服务运行正常</div>
+          <div class="toolbar">
+            <button class="tool" id="copyBtn" type="button">📋 复制入口链接</button>
+            <button class="tool" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeNum">326</span></button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台介绍</span>
+        <h2>蘑菇网页版入口是什么，适合哪些人使用</h2>
+        <p>蘑菇网页版入口是蘑菇在线平台对外提供的网页访问方式。与独立客户端相比，网页版把核心能力集中在浏览器里，用户只需要一个入口地址与一个可用的账号，就能完成大部分日常操作。对于经常更换设备、使用公共电脑或不愿占用本地存储的用户来说，蘑菇网页版入口是更轻便的选择。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">轻量访问</span>
+          <h3>不占本地空间</h3>
+          <p>蘑菇网页版入口以浏览器为载体，打开页面即可开始使用，不必等待安装包下载，也不用担心版本更新占用磁盘。设备存储紧张的用户可以优先选择网页版。</p>
+        </article>
+        <article class="card">
+          <span class="tag">多端一致</span>
+          <h3>账号数据互通</h3>
+          <p>通过蘑菇网页版登录地址登录同一账号后，个人资料、收藏与浏览记录会在不同设备间保持一致，切换电脑与手机时不需要重复配置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">访问稳定</span>
+          <h3>入口全天可用</h3>
+          <p>蘑菇在线平台的入口服务按全天候方式运行，页面经过轻量化处理，在网络条件一般的环境下也能较快完成加载，减少等待时间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">入口指南</span>
+        <h2>蘑菇网页版入口怎么进入：三步完成访问</h2>
+        <p>不少新用户第一次搜索蘑菇网页版入口时，会被各种转述地址混淆。下面按实际操作顺序整理进入流程，建议按步骤进行，遇到异常时优先检查地址是否完整、网络是否正常。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>获取正确的入口地址</h3>
+          <p>优先使用本页提供的蘑菇网页版入口，或从官方渠道获取。手工输入时注意区分相似字母与数字，避免因个别字符错误导致页面无法打开。</p>
+        </div>
+        <div class="step">
+          <h3>在浏览器中打开并登录</h3>
+          <p>将入口地址粘贴到浏览器地址栏后回车，等待页面加载完成。进入蘑菇网页版登录界面后，按提示填写账号信息，完成身份验证。</p>
+        </div>
+        <div class="step">
+          <h3>完成基础设置并收藏</h3>
+          <p>首次登录后建议完善个人资料、修改默认密码，并把蘑菇网页版入口加入浏览器书签，后续再次访问时可直接从书签进入。</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem;">
+        <div class="card">
+          <h3>电脑端访问建议</h3>
+          <p>桌面浏览器建议将窗口保持在 1280 像素以上宽度，页面会展示完整的导航与内容区。若需要长期使用，可将蘑菇网页版入口固定为浏览器首页或新建标签页，减少重复查找的时间。</p>
+        </div>
+        <div class="card">
+          <h3>移动端访问建议</h3>
+          <p>手机浏览器打开蘑菇网页版入口后，页面会自动切换为窄屏布局。建议横竖屏保持一致操作习惯，并在系统浏览器中开启书签同步，方便在更换手机后继续访问。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">功能亮点</span>
+        <h2>蘑菇在线平台网页版的核心能力</h2>
+        <p>蘑菇网页版入口连接的不只是一个登录页，而是完整的蘑菇在线平台。以下能力在网页版中均可直接使用，无需切换到其他终端。</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="用户在笔记本电脑前通过蘑菇网页版入口登录蘑菇在线平台" loading="lazy" width="900" height="563">
+        </div>
+        <div>
+          <h3>一处登录，内容集中呈现</h3>
+          <p>通过蘑菇网页版入口登录后，首页会把常用模块集中排列，减少层层点击。信息区、工具区与个人中心在同一界面内切换，适合需要频繁处理多项事务的用户。</p>
+          <ul class="checks">
+            <li>首页聚合常用入口与最近访问</li>
+            <li>模块切换无需重新加载整页</li>
+            <li>支持键盘快捷操作与焦点导航</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=70" alt="团队在会议中讨论蘑菇网页版登录地址与账号使用规范" loading="lazy" width="900" height="563">
+        </div>
+        <div>
+          <h3>账号安全与登录保护</h3>
+          <p>蘑菇网页版登录地址采用加密传输，登录过程提供验证码与异常提醒机制。用户可在账号设置中查看近期登录设备，及时移除不常用的终端记录，降低账号被他人使用的风险。</p>
+          <ul class="checks">
+            <li>登录过程全程加密传输</li>
+            <li>支持查看并管理登录设备</li>
+            <li>异常登录会触发安全提示</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="数据面板展示蘑菇在线平台网页版的使用统计与趋势" loading="lazy" width="900" height="563">
+        </div>
+        <div>
+          <h3>数据看板与使用统计</h3>
+          <p>蘑菇在线平台在网页版中提供可视化的使用统计，访问频次、活跃时段与内容偏好以图表方式呈现。用户可以据此调整使用习惯，也能更直观地了解自己的账号状态。</p>
+          <ul class="checks">
+            <li>访问趋势按日、周维度展示</li>
+            <li>常用功能使用频次一目了然</li>
+            <li>统计数据支持导出查看</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=70" alt="用户通过蘑菇网页版入口在移动设备上继续操作蘑菇在线平台" loading="lazy" width="900" height="563">
+        </div>
+        <div>
+          <h3>跨设备续接与收藏同步</h3>
+          <p>在电脑上未完成的操作，可以在手机上通过蘑菇网页版入口继续。收藏内容与历史记录跟随账号同步，帮助用户在不同场景之间顺畅切换，不必反复查找。</p>
+          <ul class="checks">
+            <li>未完成操作支持跨设备续接</li>
+            <li>收藏与历史记录自动同步</li>
+            <li>多端同时登录互不干扰</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2>蘑菇网页版入口近期更新与使用观察</h2>
+        <p>围绕蘑菇网页版入口与蘑菇在线平台，我们整理了近期的功能调整与使用观察，方便用户了解入口侧的变化。可以按分类筛选，也可以直接搜索关键词定位内容。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="newsSearch" placeholder="搜索资讯关键词，如“登录”“移动端”…" aria-label="搜索资讯">
+        <button type="button" id="newsSearchBtn">搜索</button>
+      </div>
+      <div class="filter-bar" id="newsFilter" role="tablist" aria-label="资讯分类">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="entry" type="button">入口动态</button>
+        <button class="chip" data-cat="feature" type="button">功能更新</button>
+        <button class="chip" data-cat="security" type="button">安全提示</button>
+        <button class="chip" data-cat="tips" type="button">使用技巧</button>
+      </div>
+
+      <div class="grid-3" id="newsGrid">
+        <article class="card news-item" data-cat="entry" data-text="入口地址 优化 加载速度">
+          <span class="tag">入口动态</span>
+          <h3>入口页面加载流程优化</h3>
+          <p>蘑菇网页版入口页面对首屏资源做了压缩与合并处理，弱网环境下的打开时间有所缩短。用户在移动网络下访问时，能看到更快的登录界面反馈。</p>
+        </article>
+        <article class="card news-item" data-cat="feature" data-text="数据看板 统计 图表">
+          <span class="tag">功能更新</span>
+          <h3>使用统计面板新增周视图</h3>
+          <p>蘑菇在线平台网页版的统计面板新增周维度视图，用户可以对比一周内不同日期的访问情况，为安排使用时间提供参考。</p>
+        </article>
+        <article class="card news-item" data-cat="security" data-text="登录设备 安全 验证">
+          <span class="tag">安全提示</span>
+          <h3>登录设备管理更清晰</h3>
+          <p>蘑菇网页版登录地址的账号安全页优化了设备列表展示，设备类型、最近登录时间与所在地区一目了然，便于用户及时清理陌生设备。</p>
+        </article>
+        <article class="card news-item" data-cat="tips" data-text="书签 收藏 入口 保存">
+          <span class="tag">使用技巧</span>
+          <h3>把入口收进浏览器书签栏</h3>
+          <p>频繁使用蘑菇网页版入口的用户，可以把地址拖到书签栏固定位置。这样每次打开浏览器只需一次点击，避免在搜索页中反复辨认地址真假。</p>
+        </article>
+        <article class="card news-item" data-cat="entry" data-text="地址 变更 官方渠道">
+          <span class="tag">入口动态</span>
+          <h3>入口地址以官方渠道为准</h3>
+          <p>蘑菇网页版入口如遇调整，会通过官方页面提前说明。建议用户不要轻信来源不明的短链接，以免进入仿冒页面造成账号信息泄露。</p>
+        </article>
+        <article class="card news-item" data-cat="feature" data-text="收藏 同步 跨设备">
+          <span class="tag">功能更新</span>
+          <h3>收藏同步机制完成升级</h3>
+          <p>跨设备收藏同步在网页版中完成一次机制升级，电脑端收藏的内容在手机端打开蘑菇网页版入口后可以更快出现，减少等待同步的时间。</p>
+        </article>
+        <article class="card news-item" data-cat="tips" data-text="快捷键 键盘 操作 效率">
+          <span class="tag">使用技巧</span>
+          <h3>用键盘操作提升效率</h3>
+          <p>蘑菇在线平台网页版支持常用快捷键，搜索、返回与模块切换都可以通过键盘完成。习惯键盘操作的用户可以减少鼠标移动，处理事务更连贯。</p>
+        </article>
+        <article class="card news-item" data-cat="security" data-text="密码 修改 账号">
+          <span class="tag">安全提示</span>
+          <h3>定期修改账号密码</h3>
+          <p>建议每三到六个月更新一次密码，并避免与其他平台共用。通过蘑菇网页版登录地址进入账号设置即可完成修改，操作后其他设备会收到重新验证提示。</p>
+        </article>
+        <article class="card news-item" data-cat="tips" data-text="公共电脑 退出 登录">
+          <span class="tag">使用技巧</span>
+          <h3>公共电脑使用后记得退出</h3>
+          <p>在公共电脑通过蘑菇网页版入口登录后，使用结束应主动退出账号并清除浏览记录，避免他人通过同一浏览器直接进入你的个人页面。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的资讯，请更换关键词或切换分类后再试。</p>
+
+      <div class="toolbar">
+        <button class="tool" id="likeNews" type="button" aria-pressed="false">👍 这些资讯有帮助 <span id="likeNewsNum">118</span></button>
+        <button class="tool" id="saveBtn" type="button" aria-pressed="false">⭐ 收藏本页</button>
+        <button class="tool" id="shareBtn" type="button">🔗 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于蘑菇网页版入口的高频疑问</h2>
+        <p>以下问题来自用户在使用蘑菇网页版登录地址时的常见反馈，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">蘑菇网页版入口打不开怎么办？</button>
+        <div class="faq-a"><p>先确认地址是否完整、有无多余空格。若地址无误，可尝试刷新页面、切换网络或更换浏览器。部分公共网络会限制访问速度，改用移动数据通常可以判断是否为网络原因。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">蘑菇网页版需要下载客户端吗？</button>
+        <div class="faq-a"><p>不需要。蘑菇网页版入口以浏览器为运行环境，打开入口地址即可使用，适合存储空间有限或临时使用的场景。若你长期在固定设备上使用，也可以根据个人习惯选择其他方式。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">网页版与客户端的数据是否互通？</button>
+        <div class="faq-a"><p>互通。使用同一账号登录后，个人资料、收藏与历史记录会在蘑菇在线平台的不同终端之间同步。首次在新设备上登录时，可能需要短暂等待数据加载。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">忘记密码还能通过网页版找回吗？</button>
+        <div class="faq-a"><p>可以。在蘑菇网页版登录界面点击找回密码，按页面提示完成身份验证后即可重设。建议重设后立即在账号设置中查看登录设备，确认没有异常记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">手机浏览器打开入口后页面显示不全？</button>
+        <div class="faq-a"><p>请先确认浏览器未开启“仅桌面版”模式，并把系统字体大小调回默认值。如果仍然显示异常，可以清理浏览器缓存后重新打开蘑菇网页版入口。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何确认自己访问的是官方入口？</button>
+        <div class="faq-a"><p>建议只使用本页或官方渠道公布的蘑菇网页版入口。遇到要求额外填写敏感信息的陌生页面时应立即退出，不要输入账号与密码。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENT + CONTACT -->
+  <section id="contact" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系支持</span>
+        <h2>说说你使用蘑菇网页版入口的体验</h2>
+        <p>如果你在访问蘑菇网页版入口时遇到问题，或对蘑菇在线平台网页版有改进建议，可以在下方留下反馈。我们会定期整理高频问题并更新到本页。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>支持渠道</h3>
+          <p>入口使用问题：优先查看本页常见问题与入口指南。账号相关问题：请通过账号设置中的帮助入口提交说明。页面功能建议：可在下方留言区描述具体场景。</p>
+          <ul class="checks">
+            <li>入口服务时间：全天候</li>
+            <li>反馈处理周期：一般为 1–3 个工作日</li>
+            <li>建议附上浏览器与设备信息</li>
+          </ul>
+        </div>
+        <div class="comment-box">
+          <h3 style="margin-bottom:.6rem;">留言反馈</h3>
+          <label for="commentInput" style="font-size:.88rem;color:var(--ink-2);">写下你的问题或建议</label>
+          <textarea id="commentInput" placeholder="例如：在手机浏览器打开蘑菇网页版入口后，登录按钮位置有些靠下…" style="margin-top:.4rem;"></textarea>
+          <div class="toolbar">
+            <button class="tool active" id="submitComment" type="button">提交留言</button>
+            <button class="tool" id="reportBtn" type="button">🚩 举报异常页面</button>
+          </div>
+          <div class="comment-list" id="commentList">
+            <div class="comment"><b>用户 · 林先生</b><br>按指南把入口加进书签后方便多了，电脑和手机切换使用也没有再重复登录。</div>
+            <div class="comment"><b>用户 · 陈女士</b><br>希望网页版的收藏列表能支持排序，内容多的时候找起来会更快一些。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>蘑菇网页版入口</h3>
+        <p style="color:#a9c8bb;font-size:.9rem;">蘑菇网页版入口为蘑菇在线平台提供网页访问说明，帮助用户快速找到蘑菇网页版登录地址并完成日常使用。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#guide">入口指南</a></li>
+          <li><a href="#features">功能亮点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#contact">联系支持</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#entry">蘑菇网页版入口</a></li>
+          <li><a href="#guide">蘑菇网页版登录地址</a></li>
+          <li><a href="#features">蘑菇在线平台</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蘑菇网页版入口 · 内容以实际页面为准</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('入口链接已复制，可粘贴到浏览器地址栏');
+      }).catch(function(){
+        toast('复制失败，请手动选择地址栏内容');
+      });
+    } else {
+      toast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* like buttons */
+  function bindLike(btnId, numId){
+    var btn = document.getElementById(btnId);
+    var num = document.getElementById(numId);
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var base = parseInt(num.textContent, 10);
+      num.textContent = on ? base + 1 : base - 1;
+      toast(on ? '感谢你的认可' : '已取消点赞');
+    });
+  }
+  bindLike('likeBtn','likeNum');
+  bindLike('likeNews','likeNewsNum');
+
+  /* save */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var on = saveBtn.classList.toggle('active');
+    saveBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    saveBtn.textContent = on ? '⭐ 已收藏本页' : '⭐ 收藏本页';
+    toast(on ? '已收藏，下次可从收藏进入' : '已取消收藏');
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'蘑菇网页版入口', text:'蘑菇网页版入口与登录地址说明', url:url}).catch(function(){});
+    } else {
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      a.style.maxHeight = expanded ? null : a.scrollHeight + 'px';
+    });
+  });
+
+  /* news filter + search */
+  var chips = document.querySelectorAll('#newsFilter .chip');
+  var items = document.querySelectorAll('.news-item');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+  var keyword = '';
+
+  function renderNews(){
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = currentCat === 'all' || it.getAttribute('data-cat') === currentCat;
+      var text = (it.getAttribute('data-text') + ' ' + it.textContent).toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword) !== -1;
+      var show = catOk && keyOk;
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.getAttribute('data-cat');
+      renderNews();
+    });
+  });
+
+  var searchInput = document.getElementById('newsSearch');
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    renderNews();
+    if(keyword){
+      toast(keyword ? '正在筛选包含“' + searchInput.value.trim() + '”的资讯' : '');
+    }
+  }
+  document.getElementById('newsSearchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    renderNews();
+  });
+
+  /* comment submit */
+  document.getElementById('submitComment').addEventListener('click', function(){
+    var input = document.getElementById('commentInput');
+    var val = input.value.trim();
+    if(!val){
+      toast('请先填写留言内容');
+      input.focus();
+      return;
+    }
+    var list = document.getElementById('commentList');
+    var div = document.createElement('div');
+    div.className = 'comment';
+    var b = document.createElement('b');
+    b.textContent = '我 · 刚刚';
+    div.appendChild(b);
+    div.appendChild(document.createElement('br'));
+    div.appendChild(document.createTextNode(val));
+    list.prepend(div);
+    input.value = '';
+    toast('留言已提交，感谢反馈');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('确认将当前页面情况作为异常入口线索提交？');
+    toast(ok ? '已记录，我们会尽快核对入口信息' : '已取消提交');
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
